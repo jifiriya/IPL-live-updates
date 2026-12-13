@@ -27,24 +27,6 @@ const userSchema = new mongoose.Schema(
       enum: ["USER", "ADMIN"],
       default: "USER",
     },
-    subscriptions: [
-      {
-        type: mongoose.Schema.Types.ObjectId,
-        ref: "Team",
-      },
-    ],
-    fieldPreferences: [
-      {
-        team: {
-          type: mongoose.Schema.Types.ObjectId,
-          ref: "Team",
-        },
-        fields: {
-          type: [String],
-          default: ["*"],
-        },
-      },
-    ],
   },
   { timestamps: true }
 );

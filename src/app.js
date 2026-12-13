@@ -1,6 +1,7 @@
 import express from "express";
 import cors from "cors";
 import authRoutes from "../src/routes/authRoutes.js"
+import teamRoutes from "./routes/teamRoutes.js";
 
 const app = express();
 
@@ -18,5 +19,6 @@ app.get("/api/health", (req, res) => {
 });
 
 app.use("/api/auth", authRoutes);
+app.use("/api/teams", teamRoutes);
 
 export default app;
